@@ -35,7 +35,7 @@ We are passionate about solving real-world problems with technology and helping 
 
 - Website: [zyphorlabs.com](https://zyphorlabs.com)
 - Email: [support@zyphorlabs.com](mailto:support@zyphorlabs.com)
-- Instagram: [@zyphorlabs](https://instagram.com/zyphorlabs)
+- Instagram: [@zyphorlabs](https://www.instagram.com/zyphor_labs/)
 
 ---
 
